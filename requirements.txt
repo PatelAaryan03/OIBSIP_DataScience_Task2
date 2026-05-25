@@ -7,3 +7,4 @@ jupyter>=1.0.0
 ipython>=8.15.0
 streamlit>=1.28.0
 Pillow>=10.0.0
+plotly>=5.18.0
